@@ -1,0 +1,3 @@
+العنوان: Machine learning pipeline from scratch: baseline, split, stump, encoding
+الوصف: MAE, a mean baseline, a deterministic train/val split, a decision stump and preprocessing for missing and categorical data, all in plain Python with tests.
+المهارات: Machine Learning, Feature Engineering, Model Evaluation, Python
